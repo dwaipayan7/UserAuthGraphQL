@@ -35,9 +35,9 @@ export const typeDefs = gql`
       newPassword: String!
     ): String
 
-    updateProfile(name: String, profession: String, dob: String): User
+    updateProfile(name: String, profession: String, dob: String): User!
 
-    forgetPassword(email: String!): String
+    forgetPassword(email: String!): String!
     resetPassword(email: String!, otp: String!, newPassword: String!): String
   }
 `;
